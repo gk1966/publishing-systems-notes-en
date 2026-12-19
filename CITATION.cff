@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: Please cite this English edition of the course notes.
+authors:
+- family-names: Korakakis
+  given-names: Georgios
+  orcid: https://orcid.org/0009-0005-0042-6348
+  affiliation: University of West Attica
+title: 'Publishing Systems and Electronic Publishing Applications: Course Notes (English
+  Edition)'
+version: '1.1'
+license: CC-BY-NC-ND-4.0
+doi: 10.5281/zenodo.25373765
+url: https://doi.org/10.5281/zenodo.25373765
+preferred-citation:
+  authors:
+  - family-names: Korakakis
+    given-names: Georgios
+    orcid: https://orcid.org/0009-0005-0042-6348
+    affiliation: University of West Attica
+  type: manual
+  title: 'Publishing Systems and Electronic Publishing Applications: Course Notes
+    (English Edition)'
+  year: 2026
+  version: '1.1'
+  doi: 10.5281/zenodo.25373765
+  url: https://doi.org/10.5281/zenodo.25373765
+  publisher:
+    name: Zenodo
